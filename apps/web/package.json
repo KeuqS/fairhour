@@ -21,6 +21,8 @@
     "clean": "node --eval \"for (const d of ['.next', 'coverage', 'playwright-report', 'test-results']) fs.rmSync(d, { recursive: true, force: true })\""
   },
   "dependencies": {
+    "@fairhour/api": "workspace:*",
+    "@fairhour/db": "workspace:*",
     "@fairhour/ui": "workspace:*",
     "next": "^16.4.6",
     "next-intl": "^4.16.2",
