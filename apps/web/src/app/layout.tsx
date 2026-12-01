@@ -6,6 +6,7 @@ import type { ReactNode } from "react";
 
 import { ServiceWorkerRegistration } from "@/components/service-worker-registration";
 import { ThemeProvider } from "@/components/theme-provider";
+import { TrpcProvider } from "@/lib/trpc/provider";
 
 import "./globals.css";
 
@@ -56,8 +57,10 @@ export default async function RootLayout({ children }: { readonly children: Reac
       <body className="min-h-screen bg-background text-foreground antialiased">
         <ThemeProvider {...(nonce === null ? {} : { nonce })}>
           <NextIntlClientProvider locale={locale} messages={messages} timeZone={timeZone}>
-            {children}
-            <ServiceWorkerRegistration />
+            <TrpcProvider>
+              {children}
+              <ServiceWorkerRegistration />
+            </TrpcProvider>
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>
