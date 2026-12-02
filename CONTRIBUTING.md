@@ -90,7 +90,9 @@ to coordinate with other translators.
 
 ## Reviews and merging
 
-- PRs need one maintainer approval and green checks (CI, DCO, PR title).
+- PRs need one maintainer approval and green checks (CI, DCO, PR title). Exception: pull
+  requests opened by the maintainer's AI workflow (`ai-pr` label, `.github/workflows/ai-issues.yml`)
+  merge automatically once the required checks pass, including an AI review (`AI review`).
 - We squash-merge; the PR title becomes the commit message.
 - Be kind and specific in reviews; prefer suggestions over demands.
 

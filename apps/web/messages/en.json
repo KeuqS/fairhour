@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "description": "Open-source time tracking that tells you exactly what to invoice."
+  },
+  "navigation": {
+    "appName": "Fairhour",
+    "tagline": "Every hour, fairly billed.",
+    "label": "Main navigation",
+    "skipToContent": "Skip to content",
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "projects": "Projects",
+    "entries": "Time entries",
+    "invoices": "Invoices",
+    "reports": "Reports",
+    "settings": "Settings",
+    "openPreferences": "Preferences"
+  },
+  "preferences": {
+    "title": "Preferences",
+    "language": "Language",
+    "timeZone": "Time zone",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "languageHint": "The interface language. Your choice is remembered on this device.",
+    "timeZoneHint": "Dates, weeks and reports use this time zone.",
+    "saved": "Saved"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "This is the application shell. Your timer, time entries and invoices will appear here as the web MVP is built.",
+    "previewTitle": "Locale preview",
+    "previewDescription": "Dates and numbers follow the language and time zone you choose.",
+    "previewValue": "{date} · {amount}",
+    "placeholderTitle": "Nothing to show yet",
+    "placeholderDescription": "This page is a placeholder until the dashboard item lands."
+  },
+  "health": {
+    "title": "Health check",
+    "description": "Proves the typed tRPC client reaches the API from the server and from the browser.",
+    "serverTitle": "Server component",
+    "serverDescription": "This status was read on the server through the tRPC server caller.",
+    "clientTitle": "Client component",
+    "clientDescription": "This status is fetched in the browser through React Query.",
+    "statusValue": "Status: {status}",
+    "statusOk": "The API is healthy.",
+    "statusError": "The API reported a failed check.",
+    "statusLoading": "Checking…",
+    "showError": "Show an error toast"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "close": "Close notification",
+    "badRequest": "The request was not valid. Check the data and try again.",
+    "unauthorized": "Please sign in to continue.",
+    "paymentRequired": "This feature needs an active plan.",
+    "forbidden": "You do not have permission to do that.",
+    "notFound": "We could not find what you were looking for.",
+    "methodNotSupported": "That action is not available.",
+    "timeout": "The server took too long to answer. Try again.",
+    "conflict": "That change conflicts with the current data. Refresh and try again.",
+    "preconditionFailed": "The data changed in the meantime. Refresh and try again.",
+    "payloadTooLarge": "The file or request is too large.",
+    "unsupportedMediaType": "That file type is not supported.",
+    "unprocessableContent": "Some fields need your attention.",
+    "preconditionRequired": "Refresh the page before making this change.",
+    "tooManyRequests": "Too many requests. Wait a moment and try again.",
+    "clientClosedRequest": "The request was cancelled.",
+    "notImplemented": "This feature is not available yet.",
+    "serviceUnavailable": "The service is temporarily unavailable. Try again later.",
+    "internalServerError": "The server had a problem. Try again later.",
+    "network": "We could not reach the server. Check your connection.",
+    "unknown": "Something unexpected happened. Try again."
+  },
+  "offline": {
+    "title": "You are offline",
+    "description": "Fairhour cannot reach the network right now. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "sourceLink": {
+    "label": "Source code",
+    "about": "About",
+    "aboutTitle": "About Fairhour",
+    "aboutDescription": "Fairhour is free software under the GNU AGPL-3.0. If you host a modified version, you must offer its source code to your users.",
+    "version": "Version {version}",
+    "close": "Close"
+  }
+}

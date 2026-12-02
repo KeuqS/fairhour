@@ -52,6 +52,7 @@ items:
     priority: P1
     size: M
     status: ready
+    state: done
     body: |
       Create `@fairhour/pdf` (AGPL): render a timesheet for a client and period from plain data
       (entries, totals already computed, client, workspace name, locale and time zone) so it does
@@ -70,6 +71,7 @@ items:
     priority: P2
     size: S
     status: ready
+    state: done
     body: |
       A pure serializer that exports entries as CSV (RFC 4180), safe against formula injection.
       Wiring it to the reports page comes with REP-008.

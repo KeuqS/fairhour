@@ -36,6 +36,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          # A PR or push made with GITHUB_TOKEN triggers no workflow, so the version PR would never
+          # get the checks the main ruleset requires. GH_PAT (when set) makes CI run on it.
+          token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
       - uses: ./.github/actions/setup
       - name: Detect npm publishing
         id: npm
@@ -53,11 +56,17 @@ jobs:
         with:
           version-script: pnpm release:version
           publish-script: pnpm release:publish
-          commit-message: "chore(release): version packages"
+          # With GH_PAT the commit is authored by the owner (no-reply email), so the DCO check
+          # needs a matching sign-off.
+          commit-message: |
+            chore(release): version packages
+
+            Signed-off-by: ${{ github.repository_owner }} <${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com>
           pr-title: "chore(release): version packages"
           create-github-releases: true
+          # The action v2 reads the token from this input and rejects a different GITHUB_TOKEN env.
+          github-token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_PUBLISH_ENABLED: ${{ steps.npm.outputs.enabled }}
           NPM_CONFIG_PROVENANCE: "true"
       - name: Find released apps

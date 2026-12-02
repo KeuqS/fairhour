@@ -44,6 +44,7 @@ items:
     priority: P0
     size: M
     status: ready
+    state: done
     body: |
       The contract every Phase 3 item implements. Write `docs/design/data-model.md` and
       `docs/adr/0006-data-model-and-tenancy.md` covering: every table and column with types (ids,
@@ -69,6 +70,7 @@ items:
     priority: P1
     size: M
     status: ready
+    state: done
     body: |
       Create `@fairhour/db` (AGPL) without domain tables: Drizzle ORM + postgres.js client, a zod
       env schema (`DATABASE_URL`, pool size), `drizzle.config.ts`, a `migrate` script (`pnpm
@@ -91,6 +93,7 @@ items:
     priority: P1
     size: M
     status: ready
+    state: done
     body: |
       Create `@fairhour/api` (AGPL): tRPC 11 init, a context factory that turns a request into
       `{ session, workspace }` through an injected `SessionResolver` interface (implemented by
@@ -111,6 +114,7 @@ items:
     priority: P1
     size: L
     status: blocked
+    state: done
     depends_on: [DATA-011, DATA-012]
     body: |
       Implement the tables specified in `docs/design/data-model.md`: workspaces, memberships,
@@ -135,6 +139,7 @@ items:
     priority: P1
     size: S
     status: blocked
+    state: done
     depends_on: [DATA-002]
     body: |
       Forward-only migration policy, `pnpm db:migrate`, an optional `MIGRATE_ON_BOOT=true` for
@@ -153,6 +158,7 @@ items:
     priority: P0
     size: M
     status: blocked
+    state: done
     depends_on: [DATA-002]
     body: |
       All data access goes through repositories created for one workspace. Build the foundation the
@@ -175,6 +181,7 @@ items:
     priority: P1
     size: M
     status: blocked
+    state: done
     depends_on: [DATA-004]
     body: |
       CRUD, archive and listing for clients, projects (billing mode, rounding, currency), tasks and
@@ -212,6 +219,7 @@ items:
     priority: P2
     size: M
     status: blocked
+    state: done
     depends_on: [DATA-004]
     body: |
       Hourly and daily rates at workspace, client, project and task level (as resolved by
@@ -265,6 +273,7 @@ items:
     priority: P1
     size: M
     status: blocked
+    state: done
     depends_on: [DATA-017, DATA-002]
     body: |
       Better Auth with database sessions through the Drizzle adapter, on the auth tables created by
@@ -304,6 +313,7 @@ items:
     priority: P1
     size: M
     status: blocked
+    state: done
     depends_on: [DATA-004, DATA-006]
     body: |
       Roles: owner, admin, member, viewer. Owners manage billing-relevant settings, admins manage
