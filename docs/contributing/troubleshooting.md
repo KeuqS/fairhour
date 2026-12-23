@@ -72,14 +72,14 @@ If the container is running but the inbox is still empty, inspect its startup ou
 Install the browser binaries once after `pnpm install`, then run the end-to-end suite again:
 
 ```bash
-pnpm exec playwright install
+pnpm --filter @fairhour/web exec playwright install
 pnpm test:e2e
 ```
 
 On Linux, if Playwright reports missing system libraries, install them with the supported helper:
 
 ```bash
-pnpm exec playwright install --with-deps
+pnpm --filter @fairhour/web exec playwright install --with-deps
 ```
 
 The helper may require administrator privileges because it installs operating-system packages.
