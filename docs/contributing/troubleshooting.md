@@ -54,7 +54,7 @@ docker compose up -d mailpit
 docker compose ps mailpit
 ```
 
-Open <http://localhost:8025> for the inbox. The application sends mail to `localhost:1025`, so the
+Open `http://localhost:8025` for the inbox. The application sends mail to `localhost:1025`, so the
 development values in `.env` should be:
 
 ```dotenv
